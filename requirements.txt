@@ -20,3 +20,4 @@ RestrictedPython>=7.0
 # llama-index>=0.11.0
 # llama-index-llms-anthropic>=0.4.0
 # crewai>=0.80.0
+# langgraph>=0.2.0
